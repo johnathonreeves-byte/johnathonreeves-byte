@@ -1,4 +1,4 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22johnathonreeves-byte%22%2C%22name%22%3A%22Johnathon%20Reeves%22%2C%22email%22%3A%22johnathon.reeves%40gmail.com%22%2C%22linkedin%22%3A%22%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22professional%20summary%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%22PC%20Assembly%22%2C%22Computer%20Hardware%22%2C%22Operating%20Systems%22%2C%22Microsoft%20365%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Utility%20Locator%22%2C%22Help%20Desk%20Specialist%22%5D%2C%22customHeadlines%22%3A%5B%22Utility%20Locator%22%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%7B%22name%22%3A%22Foundational%20Skills%20for%20IT%20Professionals%22%2C%22issuer%22%3A%22MyComputerCareer%22%2C%22link%22%3A%22https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1rmlG9rtqjx_9NSYtPO3cgN0y6dUlI6C8%22%2C%22badge%22%3A%22%22%7D%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22johnathonreeves-byte%22%2C%22name%22%3A%22Johnathon%20Reeves%22%2C%22email%22%3A%22johnathon.reeves%40gmail.com%22%2C%22linkedin%22%3A%22www.linkedin.com%2Fin%2Fjohnathon-reeves-882020279%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22professional%20summary%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%22PC%20Assembly%22%2C%22Computer%20Hardware%22%2C%22Operating%20Systems%22%2C%22Microsoft%20365%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Utility%20Locator%22%2C%22Help%20Desk%20Specialist%22%5D%2C%22customHeadlines%22%3A%5B%22Utility%20Locator%22%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%7B%22name%22%3A%22Foundational%20Skills%20for%20IT%20Professionals%22%2C%22issuer%22%3A%22MyComputerCareer%22%2C%22link%22%3A%22https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1rmlG9rtqjx_9NSYtPO3cgN0y6dUlI6C8%22%2C%22badge%22%3A%22%22%7D%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 *IT Professional*
 
-[![GITHUB](https://img.shields.io/badge/GITHUB-%40johnathonreeves-byte-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/johnathonreeves-byte) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johnathon.reeves@gmail.com)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/johnathon-reeves-882020279) [![GITHUB](https://img.shields.io/badge/GITHUB-%40johnathonreeves-byte-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/johnathonreeves-byte) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:johnathon.reeves@gmail.com)
 
 </div>
 
